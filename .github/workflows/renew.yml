@@ -1,4 +1,4 @@
-name: Auto-renew-katabump
+name: Auto-Katabump📦
 on:
   workflow_dispatch:
   schedule:
